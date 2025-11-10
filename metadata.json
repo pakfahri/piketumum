@@ -1,0 +1,5 @@
+{
+  "name": "Public Duty Roster Generator",
+  "description": "A digital tool to automatically and fairly create student duty schedules. It features flexible data management, an automatic and fair schedule generator, an intuitive visual display, drag-and-drop adjustments, history storage, and export/print functionalities.",
+  "requestFramePermissions": []
+}
